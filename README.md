@@ -5,7 +5,7 @@ selection checklist, cost-comparison engine, and a behavioral drawdown coach.
 
 ## Run
 
-    pip install streamlit plotly
+    pip install -r requirements.txt
     streamlit run app.py --server.port 8501 --server.address 0.0.0.0
 
 ## Tests
