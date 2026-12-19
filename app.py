@@ -15,7 +15,7 @@ import pandas as pd
 import plotly.graph_objects as go
 import streamlit as st
 
-from engine import (CRISES, FUNDS, deterministic_fv, gate_results, recommend,
+from engine import (CRISES, FUNDS, GATES, deterministic_fv, gate_results, recommend,
                     score, simulate, simulate_trades, summarize, milestone_table,
                     wealth_after_costs)
 
